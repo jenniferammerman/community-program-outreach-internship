@@ -33,7 +33,7 @@ Created visual progress-tracking materials to help participants understand and m
 
 Researched and organized employment, education, transportation, financial education, childcare, and other community resources.
 
-<img src="community-resource-directory.png" width="700">
+<img src="community-resource-directory.png" width="700"> <img src="community-resource-directory2.png" width="700">
 
 ### Community Outreach & Communication
 
