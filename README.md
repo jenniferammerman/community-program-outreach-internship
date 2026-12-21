@@ -21,7 +21,7 @@ Worked directly with the program coordinator to research community resources, or
 
 Developed a comprehensive 15-page participant resource and onboarding packet consolidating essential program information, goal-setting tools, progress tracking, and community resources.
 
-<img src="welcome-packet-preview.png" width="700">
+<img src="welcome-packet-preview.png" width="375">
 
 ### Participant Progress Tracking
 
