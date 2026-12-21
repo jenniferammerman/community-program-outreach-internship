@@ -27,13 +27,13 @@ Developed a comprehensive 15-page participant resource and onboarding packet con
 
 Created visual progress-tracking materials to help participants understand and monitor their progress toward program goals.
 
-<img src="participant-progress-graph.png" width="375"> <img src="participant-progress.png" width="520">
+<img src="participant-progress-graph.png" width="375"> <img src="participant-progress.png" width="505">
 
 ### Community Resource Research
 
 Researched and organized employment, education, transportation, financial education, childcare, and other community resources.
 
-<img src="community-resource-directory.png" width="700"> <img src="community-resource-directory2.png" width="700">
+<img src="community-resource-directory.png" width="400"> <img src="community-resource-directory2.png" width="400">
 
 ### Community Outreach & Communication
 
