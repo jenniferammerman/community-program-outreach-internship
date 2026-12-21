@@ -27,7 +27,7 @@ Developed a comprehensive 15-page participant resource and onboarding packet con
 
 Created visual progress-tracking materials to help participants understand and monitor their progress toward program goals.
 
-<img src="participant-progress-graph.png" width="550"> <img src="participant-progress.png" width="550">
+<img src="participant-progress-graph.png" width="375"> <img src="participant-progress.png" width="520">
 
 ### Community Resource Research
 
