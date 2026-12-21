@@ -2,7 +2,7 @@
 
 ## Overview
 
-Completed a Program Outreach Marketing Internship with a public housing organization in Pennsylvania from May to July 2026. Supported a Family Self-Sufficiency (FSS) Program through research, outreach development, participant resources, and communication materials.
+Completed a Program Outreach Marketing Internship with a public housing organization in Pennsylvania. Supported a Family Self-Sufficiency (FSS) Program through research, outreach development, participant resources, and communication materials.
 
 Worked directly with the program coordinator to research community resources, organize program information, track outreach engagement, and develop materials to support participant engagement and program operations.
 
