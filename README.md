@@ -39,7 +39,7 @@ Researched and organized employment, education, transportation, financial educat
 
 Developed presentation materials for community outreach and redesigned existing program materials to improve readability and consistency.
 
-<img src="community-outreach-presentation.png" width="700">
+<img src="community-outreach-presentation.png" width="500"> <img src="community-outreach-presentation2.png" width="500">
 
 ## Experience & Skills
 
